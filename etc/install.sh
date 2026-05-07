@@ -3,7 +3,7 @@
 # Install Q100 PA Server on Raspberry Pi 4
 # Orignal design by Michael, EA7KIR
 
-GOVERSION=1.25.4
+GOVERSION=1.26.2
 
 # nmcli device
 # DEVICE  TYPE      STATE                   CONNECTION 
